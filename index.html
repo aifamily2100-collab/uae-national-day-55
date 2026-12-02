@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اليوم الوطني الإماراتي الـ55 | مدرسة عالية – روضة وحلقة أولى</title>
+<meta name="description" content="منصة مدرسة عالية – حلقة أولى للاحتفال باليوم الوطني الإماراتي الـ55: تهنئة، شهادات، خريطة تفاعلية، مسابقات ومشاركات الطلاب وأولياء الأمور.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 3'><rect width='4' height='1' fill='%2300843D'/><rect y='1' width='4' height='1' fill='%23fff'/><rect y='2' width='4' height='1' fill='%23000'/><rect width='1' height='3' fill='%23E4002B'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Reem+Kufi:wght@500;700&family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="config.js"></script>
+</head>
+<body>
+
+<div id="loader"><div class="ld-flag"><i></i><b></b><b></b><b></b></div><p>دام عزّك يا وطن</p></div>
+<div class="flagbar"><span></span><span></span><span></span><span></span></div>
+<canvas id="fx"></canvas>
+
+<!-- ===== الشريط العلوي ===== -->
+<header id="top">
+  <div class="brand">
+    <img class="logo" data-cfg="MINISTRY_LOGO" alt="وزارة التربية والتعليم">
+    <div><b>اليوم الوطني الإماراتي الـ55</b><small id="schoolTop"></small><small class="dept-top" id="deptTop"></small></div>
+  </div>
+  <nav id="nav">
+    <a href="#home">الرئيسية</a>
+    <a href="#story">قصة الاتحاد</a>
+    <a href="#emirates">خريطة الإمارات</a>
+    <a href="#symbols">رموزنا</a>
+    <a href="#kids">ركن الصغار</a>
+    <a href="#gallery">معرض الصور</a>
+    <a href="#studio">استوديو التهنئة</a>
+    <a href="#quiz">التحدّي</a>
+    <a href="#share" class="nav-cta">شاركونا</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+</header>
+
+<!-- ===== الواجهة ===== -->
+<section id="home" class="hero">
+  <div class="slides" id="slides"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-inner">
+    <div class="pill">🇦🇪 2 ديسمبر 1971 — 2 ديسمبر 2026 · عام الأسرة</div>
+    <h1>
+      <span class="l1">الإمارات…</span>
+      <span class="l2">بيتٌ يجمعنا</span>
+    </h1>
+    <div class="rotator"><span>اتحادٌ يجمع</span><span>أسرةٌ تبني</span><span>وطنٌ يزهو</span><span>جيلٌ يحلم</span></div>
+    <div class="big55"><span>5</span><span>5</span><em>عاماً من الاتحاد</em></div>
+    <div class="hero-actions">
+      <a href="#share" class="btn btn-red">✍️ شاركونا تهنئتكم</a>
+      <a href="#studio" class="btn btn-glass">🎨 صمّموا بطاقتكم</a>
+      <button class="btn btn-glass" id="anthemBtn">🎵 <span id="anthemTxt">السلام الوطني</span></button>
+    </div>
+    <div class="countdown" id="countdown"></div>
+  </div>
+  <a href="#stats" class="scroll-hint" aria-label="انزل">⌄</a>
+</section>
+
+<!-- ===== الأرقام الحيّة ===== -->
+<section id="stats" class="stats-band">
+  <div class="stat"><b data-to="55">0</b><span>عاماً من الاتحاد</span></div>
+  <div class="stat"><b data-to="6">0</b><span>إمارات أعلنت الاتحاد 1971</span></div>
+  <div class="stat"><b data-to="1972">0</b><span>اكتمال البيت بانضمام رأس الخيمة</span></div>
+  <div class="stat"><b data-to="7">0</b><span>إمارات… بيتٌ واحد</span></div>
+</section>
+
+<!-- ===== كلمة المديرة ===== -->
+<section class="principal reveal">
+  <div class="container pr-wrap">
+    <div class="pr-badge">🏫</div>
+    <div>
+      <h3>كلمة مديرة المدرسة</h3>
+      <p class="quote">«في اليوم الوطني الخامس والخمسين نرفع رؤوسنا فخراً بوطنٍ جعل من الاتحاد قوة ومن الأسرة أساساً للبناء. نحيّي أبناءنا الطلبة وأولياء الأمور والهيئتين التدريسية والإدارية، ونجدد العهد بأن نُعدّ جيلاً يحمل قيم زايد ويواصل مسيرة الإنجاز. كل عام والإمارات بخير.»</p>
+      <b class="pr-name" id="principalName"></b>
+      <small id="schoolName2"></small>
+    </div>
+  </div>
+</section>
+
+<!-- ===== قصة الاتحاد ===== -->
+<section id="story">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">قصة الاتحاد</span><h2>محطاتٌ صنعت الاتحاد</h2><p>من لقاءٍ بين أخوين إلى دولةٍ من سبع إمارات… ثم إلى الفضاء.</p></div>
+    <div class="story-rail" id="storyRail"></div>
+  </div>
+</section>
+
+<!-- ===== الخريطة ===== -->
+<section id="emirates" class="dark">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">خريطة الإمارات</span><h2>سبعُ إماراتٍ… وبيتٌ واحد</h2><p>اضغطوا على أي إمارة لتقترب الخريطة منها وتتعرّفوا عليها، ثم جرّبوا «تحدّي الخريطة».</p></div>
+    <div class="map-grid reveal">
+      <div class="map-box">
+        <button class="zoom-out" id="zoomOut">⤢ الخريطة كاملة</button>
+        <svg id="uaeMap" viewBox="0 0 600 460" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة الإمارات السبع">
+          <defs>
+            <pattern id="waves" width="40" height="12" patternUnits="userSpaceOnUse"><path d="M0 6 Q10 0 20 6 T40 6" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="1.5"/></pattern>
+            <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <rect x="-400" y="-400" width="1400" height="1300" fill="url(#waves)"/>
+          <path d="M538,16 L575,0 L600,0 L600,60 L575,45 L560,72 L552,40 Z" class="neighbor"/>
+          <path d="M570,151 L600,170 L600,460 L414,460 L414,437 L437,387 L471,287 L504,250 L518,162 Z" class="neighbor"/>
+          <path d="M0,280 L21,275 L138,406 L414,437 L414,460 L0,460 Z" class="neighbor"/>
+          <g id="ems">
+            <path class="em" id="em-abudhabi" data-id="abudhabi" d="M21,244 L80,250 L153,261 L200,258 L236,262 L290,236 L341,216 L380,190 L408,169 L425,187 L471,162 L490,200 L504,250 L471,287 L437,387 L414,437 L300,428 L138,406 L60,330 L21,275 Z"/>
+            <path class="em" id="em-dubai" data-id="dubai" d="M408,169 L420,152 L440,132 L454,114 L475,135 L471,162 L425,187 Z"/>
+            <path class="em" id="em-sharjah" data-id="sharjah" d="M454,114 L463,102 L468,109 L476,104 L485,112 L503,98 L515,130 L518,162 L490,200 L471,162 L475,135 Z"/>
+            <path class="em" id="em-ajman" data-id="ajman" d="M463,102 L470,95 L476,104 L468,109 Z"/>
+            <path class="em" id="em-uaq" data-id="uaq" d="M470,95 L489,75 L503,98 L485,112 L476,104 Z"/>
+            <path class="em" id="em-rak" data-id="rak" d="M489,75 L505,62 L522,51 L530,35 L538,16 L552,40 L548,80 L530,100 L515,130 L503,98 Z"/>
+            <path class="em" id="em-fujairah" data-id="fujairah" d="M548,80 L560,72 L564,105 L567,135 L570,151 L518,162 L515,130 L530,100 Z"/>
+          </g>
+          <g id="pins"></g>
+          <g class="islands">
+            <circle cx="430" cy="40" r="3"/><circle cx="420" cy="46" r="2"/><text x="400" y="30">طنب الكبرى وطنب الصغرى</text>
+            <circle cx="380" cy="70" r="3"/><text x="355" y="88">أبو موسى</text>
+          </g>
+          <text class="sea" x="110" y="120">الخليج العربي</text>
+          <text class="sea" x="560" y="230" transform="rotate(-70 560 230)">خليج عُمان</text>
+          <text class="sea small" x="540" y="400">عُمان</text>
+          <text id="selLabel" x="300" y="455" text-anchor="middle"></text>
+        </svg>
+        <div class="chips" id="chips"></div>
+      </div>
+      <aside class="info" id="info">
+        <span class="kicker">استكشفوا</span>
+        <h3>الإمارات السبع</h3>
+        <p>أعلنت ست إمارات قيام الاتحاد في 2 ديسمبر 1971، وانضمت رأس الخيمة في 10 فبراير 1972. اضغطوا على أي إمارة في الخريطة.</p>
+      </aside>
+    </div>
+
+    <div class="game reveal" id="game">
+      <div>
+        <h3>🎯 تحدّي الخريطة</h3>
+        <p>هل تعرفون مكان كل إمارة؟ <span class="score">النقاط: <b id="gScore">0</b>/7</span> <span class="score">⏱ <b id="gTime">0</b> ث</span></p>
+        <div id="ask" class="ask"></div>
+        <div id="gfb" class="gfb"></div>
+      </div>
+      <button class="btn btn-gold" id="gameBtn">ابدؤوا التحدّي</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== الرموز ===== -->
+<section id="symbols">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">رموزنا</span><h2>رموزٌ نعتزّ بها</h2><p>هويتنا التي نحملها في القلب، ونحترمها في كل مكان. اقلبوا البطاقة لتعرفوا أكثر.</p></div>
+    <div class="sym-grid" id="symGrid"></div>
+  </div>
+</section>
+
+<!-- ===== ركن الصغار ===== -->
+<section id="kids" class="kids">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">ركن الصغار</span><h2>نلعب ونتعلّم عن وطننا</h2><p>لعبة المطابقة ولوحة تلوين العلم — مناسبة لطلاب الروضة والحلقة الأولى.</p></div>
+    <a href="#share" class="share-hint reveal"><span>📤</span><div><b>صمّمتم شيئاً جميلاً؟</b> حمّلوه ثم شاركونا به على لوح المشاركات — في قسم «🌟 من تصميمي في الموقع»</div><em>شاركونا ←</em></a>
+    <div class="studio reveal">
+      <div class="st-tabs">
+        <button class="st-tab active" data-p="match" data-g="kids">🧩 لعبة المطابقة</button>
+        <button class="st-tab" data-p="color" data-g="kids">🎨 لوّن العلم</button>
+      </div>
+
+      <div class="st-pane active" id="p-match" data-g="kids">
+        <div class="match-wrap">
+          <div class="match-bar">
+            <span>⭐ أزواج: <b id="mPairs">0</b>/<b id="mTot">6</b></span>
+            <span>👆 محاولات: <b id="mMoves">0</b></span>
+            <span>⏱ <b id="mTime">0</b> ث</span>
+            <select id="mMode" aria-label="نوع اللعبة">
+              <option value="landmark">الإمارة ← معلمها</option>
+              <option value="symbol">الرمز ← اسمه</option>
+            </select>
+            <button class="btn btn-gold" id="mNew">🔄 لعبة جديدة</button>
+          </div>
+          <div class="match-grid" id="mGrid"></div>
+          <p class="note-s center-t">اقلبوا بطاقتين في كل مرة، وابحثوا عن البطاقتين المتطابقتين.</p>
+        </div>
+      </div>
+
+      <div class="st-pane" id="p-color" data-g="kids">
+        <div class="st-controls">
+          <h3>اختاروا لوناً ثم اضغطوا على جزء من العلم</h3>
+          <div class="palette" id="palette"></div>
+          <div class="row">
+            <button class="btn btn-green" id="colCheck">✔️ هل لوّنتُ صحيحاً؟</button>
+            <button class="btn btn-dark" id="colReset">🧽 مسح</button>
+            <button class="btn btn-gold" id="colDl">⬇️ تحميل</button>
+          </div>
+          <p class="col-fb" id="colFb"></p>
+          <div class="flag-facts">
+            <b>ألوان العلم الأربعة:</b>
+            <ul><li>🟥 الأحمر</li><li>🟩 الأخضر</li><li>⬜ الأبيض</li><li>⬛ الأسود</li></ul>
+            <small>نحتفل بيوم العلم كل عام في 3 نوفمبر.</small>
+          </div>
+        </div>
+        <div class="color-board">
+          <svg id="colorFlag" viewBox="0 0 400 240" xmlns="http://www.w3.org/2000/svg">
+            <rect class="cpart" data-part="red" x="0" y="0" width="100" height="240"/>
+            <rect class="cpart" data-part="green" x="100" y="0" width="300" height="80"/>
+            <rect class="cpart" data-part="white" x="100" y="80" width="300" height="80"/>
+            <rect class="cpart" data-part="black" x="100" y="160" width="300" height="80"/>
+            <rect x="0" y="0" width="400" height="240" fill="none" stroke="#14182b" stroke-width="4"/>
+          </svg>
+          <div class="pole"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== المعرض ===== -->
+<section id="gallery" class="dark">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">معرض الصور</span><h2>وطن الإنجاز… بعدسة الفخر</h2><p>اضغطوا على أي صورة لعرضها بالحجم الكامل.</p></div>
+    <div class="tabs" id="galTabs">
+      <button class="tab active" data-f="all">الكل</button>
+      <button class="tab" data-f="landmarks">معالم</button>
+    </div>
+    <div class="masonry" id="galGrid"></div>
+  </div>
+</section>
+<div class="lightbox" id="lightbox"><button class="lb-x" id="lbX">×</button><button class="lb-nav prev" id="lbPrev">›</button><div class="lb-media" id="lbMedia"></div><button class="lb-nav next" id="lbNext">‹</button><p id="lbCap"></p></div>
+
+<!-- ===== استوديو التهنئة ===== -->
+<section id="studio">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">استوديو التهنئة</span><h2>صمّموا تهنئتكم بأنفسكم</h2><p>بطاقة تهنئة باسمكم، أو إطار وطني لصورتكم الشخصية — جاهزة للتحميل والمشاركة.</p></div>
+    <a href="#share" class="share-hint reveal"><span>📤</span><div><b>صمّمتم شيئاً جميلاً؟</b> حمّلوه ثم شاركونا به على لوح المشاركات — في قسم «🌟 من تصميمي في الموقع»</div><em>شاركونا ←</em></a>
+    <div class="studio reveal">
+      <div class="st-tabs">
+        <button class="st-tab active" data-p="card">💌 بطاقة تهنئة</button>
+        <button class="st-tab" data-p="frame">🖼️ إطار الصورة</button>
+        <button class="st-tab" data-p="future">🌟 أنا إماراتي المستقبل</button>
+      </div>
+      <div class="st-pane" id="p-future">
+        <div class="st-controls">
+          <label>اسمي<input id="fuName" placeholder="مثال: سلامة" maxlength="25"></label>
+          <label>الصف<select id="fuGrade"><option value="">—</option><option>KG1</option><option>KG2</option><option>الأول</option><option>الثاني</option><option>الثالث</option><option>الرابع</option></select></label>
+          <label>عندما أكبر سأصبح…</label>
+          <div class="jobs" id="jobs"></div>
+          <label>كيف ستخدم وطنك؟ (اختياري)<input id="fuWish" maxlength="45" placeholder="مثال: سأصنع روبوتات تساعد الناس"></label>
+          <div class="row"><button class="btn btn-green" id="fuDl">⬇️ تحميل بطاقتي</button></div>
+        </div>
+        <canvas id="futureCv" width="1080" height="1350"></canvas>
+      </div>
+      <div class="st-pane active" id="p-card">
+        <div class="st-controls">
+          <label>الاسم<input id="cName" placeholder="مثال: عائلة سالم الكعبي" maxlength="30"></label>
+          <label>العبارة
+            <select id="cMsg">
+              <option>كل عام والإمارات بخير</option>
+              <option>دام عزّك يا وطن</option>
+              <option>عيد اتحاد سعيد — 55 عاماً من المجد</option>
+              <option>الإمارات… بيتٌ يجمعنا</option>
+              <option>دام عزّك يا دار زايد</option>
+            </select>
+          </label>
+          <label>التصميم</label>
+          <div class="themes" id="cTheme">
+            <button class="th active" data-t="0" style="background:linear-gradient(135deg,#00843D,#0b0b0b,#E4002B)"></button>
+            <button class="th" data-t="1" style="background:linear-gradient(135deg,#f7efe0,#c9a227)"></button>
+            <button class="th" data-t="2" style="background:linear-gradient(135deg,#0b1d3a,#1c5d8c)"></button>
+            <button class="th" data-t="3" style="background:linear-gradient(135deg,#fff,#e9f6ee)"></button>
+          </div>
+          <div class="row">
+            <button class="btn btn-green" id="cDl">⬇️ تحميل</button>
+            <button class="btn btn-dark" id="cWa">مشاركة واتساب</button>
+          </div>
+        </div>
+        <canvas id="cardCv" width="1080" height="1350"></canvas>
+      </div>
+      <div class="st-pane" id="p-frame">
+        <div class="st-controls">
+          <label class="file-pick">📷 اختاروا صورة<input type="file" id="fImg" accept="image/*" hidden></label>
+          <label>النص أسفل الإطار<input id="fTxt" value="فخور بوطني 🇦🇪 55" maxlength="30"></label>
+          <label>تكبير الصورة<input type="range" id="fZoom" min="1" max="3" step=".05" value="1"></label>
+          <p class="note-s">الصورة تُعالج داخل جهازكم فقط ولا تُرفع لأي مكان.</p>
+          <div class="row"><button class="btn btn-green" id="fDl">⬇️ تحميل الصورة</button></div>
+        </div>
+        <canvas id="frameCv" width="1080" height="1080"></canvas>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== المسابقة ===== -->
+<section id="quiz" class="dark">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">تحدّي الاتحاد</span><h2>كم تعرفون عن قصة وطنكم؟</h2></div>
+    <div class="quiz reveal">
+      <div class="q-top"><span>السؤال <b id="qNum">1</b> من <b id="qTot"></b></span><div class="dots" id="dots"></div></div>
+      <div class="q-text" id="qText"></div>
+      <div class="q-opts" id="qOpts"></div>
+      <div class="q-foot"><span id="qFb"></span><button class="btn btn-gold" id="qNext" disabled>التالي</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== المشاركة (Padlet) ===== -->
+<section id="share">
+  <div class="container">
+    <div class="sec-head reveal"><span class="kicker">شاركونا</span><h2>من بيتنا… إلى بيت الاتحاد</h2><p>اكتبوا تهنئتكم للإمارات، وأضيفوا رسمة أو صورة أو مقطعاً قصيراً — اضغطوا زر ➕ داخل اللوح.</p></div>
+    <div class="padlet-steps reveal">
+      <div><b>1</b>اضغطوا زر ➕ في اللوح</div>
+      <div><b>2</b>اكتبوا الاسم الأول والصف والتهنئة</div>
+      <div><b>3</b>أرفقوا رسمة أو صورة، أو ما صمّمتموه في الموقع</div>
+      <div><b>4</b>اضغطوا «نشر» فتظهر مشاركتكم مباشرة ✅</div>
+    </div>
+    <div class="padlet-box reveal" id="padletBox"></div>
+    <div class="row center"><a class="btn btn-red" id="padletOpen" target="_blank" rel="noopener" hidden>↗ فتح اللوح في صفحة كاملة</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="ft-flag"><span></span><span></span><span></span><span></span></div>
+  <div class="ft-logos"><img data-cfg="MINISTRY_LOGO" alt=""><img data-cfg="SCHOOL_LOGO" alt=""></div>
+  <p><b id="ftSchool"></b> · <span id="ftMin"></span></p>
+  <p>مديرة المدرسة: <span id="ftPr"></span></p>
+  <p class="ft-dept">🤖 بإشراف <b id="ftDept"></b></p>
+  <small>🇦🇪 اليوم الوطني الإماراتي الـ55 — كل عام والإمارات بخير</small>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="للأعلى">↑</button>
+<div class="toast" id="toast"></div>
+<audio id="aud" preload="none"></audio>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
