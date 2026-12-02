@@ -329,11 +329,11 @@ input[type=range]{padding:0;accent-color:var(--red)}
 .col-fb{font-weight:800;font-size:1.15rem;min-height:1.8rem;color:var(--green);margin-top:.8rem}
 .flag-facts{background:#f8f9fc;border-radius:16px;padding:1rem 1.2rem;margin-top:1rem}
 .flag-facts ul{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin:.4rem 0}
-.color-board{position:relative;padding:1rem 2rem 1rem 0;justify-self:center;width:100%;max-width:560px}
-#colorFlag{width:100%;filter:drop-shadow(0 12px 24px rgba(0,0,0,.18));animation:flutter 3s ease-in-out infinite;transform-origin:right center}
+.color-board{position:relative;padding:1rem 0 1rem 2rem;justify-self:center;width:100%;max-width:560px}
+#colorFlag{width:100%;filter:drop-shadow(0 12px 24px rgba(0,0,0,.18));animation:flutter 3s ease-in-out infinite;transform-origin:left center}
 .cpart{cursor:pointer;stroke:#b9bccb;stroke-width:1.5;stroke-dasharray:6 5;transition:fill .3s}
 .cpart:hover{opacity:.85}
-.pole{position:absolute;right:.6rem;top:0;bottom:-2rem;width:10px;border-radius:6px;background:linear-gradient(90deg,#999,#eee,#999)}
+.pole{position:absolute;left:.6rem;top:0;bottom:-2rem;width:10px;border-radius:6px;background:linear-gradient(90deg,#999,#eee,#999)}
 .jobs{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:.5rem;margin-bottom:1rem}
 .job{display:flex;flex-direction:column;align-items:center;gap:.1rem;padding:.6rem .3rem;border-radius:14px;border:2px solid #e3e5ee;background:#fafbfe;cursor:pointer;font-weight:700;font-size:.9rem;transition:.2s}
 .job span{font-size:1.9rem}
@@ -348,6 +348,12 @@ input[type=range]{padding:0;accent-color:var(--red)}
 .share-hint b{color:var(--green)}
 .share-hint em{font-style:normal;font-weight:900;background:var(--red);color:#fff;padding:.4rem 1rem;border-radius:50px;white-space:nowrap}
 @media(max-width:600px){.share-hint{flex-wrap:wrap;text-align:center;justify-content:center}}
+
+/* علم مرسوم بدل رمز 🇦🇪 (يظهر صحيحاً على كل الأجهزة) */
+.flag-ic{display:inline-block;width:1.5em;height:.9em;vertical-align:-.1em;margin-inline:.15em;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.15);
+  background:linear-gradient(90deg,#E4002B 0 25%,transparent 25%),linear-gradient(180deg,#00843D 0 33.4%,#fff 33.4% 66.7%,#000 66.7%)}
+/* الشريط الأحمر جهة السارية (يسار العلم) حتى في الصفحة العربية */
+.ld-flag,.mini-flag{direction:ltr}
 
 /* لوح Padlet */
 .padlet-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.8rem;margin-bottom:1.4rem}

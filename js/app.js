@@ -238,8 +238,9 @@ addEventListener('keydown', e => {
 
 /* ---------- أدوات الرسم ---------- */
 function flag(c, x, y, w, h) {
-  c.fillStyle = '#E4002B'; c.fillRect(x + w * .75, y, w * .25, h);
-  ['#00843D', '#fff', '#000'].forEach((col, i) => { c.fillStyle = col; c.fillRect(x, y + i * h / 3, w * .75, h / 3); });
+  // الشريط الأحمر جهة السارية (يسار العلم)
+  c.fillStyle = '#E4002B'; c.fillRect(x, y, w * .25, h);
+  ['#00843D', '#fff', '#000'].forEach((col, i) => { c.fillStyle = col; c.fillRect(x + w * .25, y + i * h / 3, w * .75, h / 3); });
 }
 function fitText(c, txt, max, size, weight = 900, fam = 'Cairo') {
   do { c.font = `${weight} ${size}px ${fam}`; size -= 2; } while (c.measureText(txt).width > max && size > 14);
@@ -416,7 +417,7 @@ $('#colDl').onclick = () => {
   const map = { red: [0, 0, 1, 3], green: [1, 0, 3, 1], white: [1, 1, 3, 1], black: [1, 2, 3, 1] };
   $$('.cpart').forEach(p => { const [x, y, w, h] = map[p.dataset.part]; c.fillStyle = p.dataset.c || '#f4f1ea'; c.fillRect(150 + x * 225, 150 + y * 180, w * 225, h * 180); });
   c.strokeStyle = '#14182b'; c.lineWidth = 6; c.strokeRect(150, 150, 900, 540);
-  c.fillStyle = '#14182b'; c.textAlign = 'center'; c.direction = 'rtl'; c.font = '800 54px Cairo'; c.fillText('لوّنتُ علم وطني 🇦🇪', 600, 100);
+  c.fillStyle = '#14182b'; c.textAlign = 'center'; c.direction = 'rtl'; c.font = '800 54px Cairo'; c.fillText('لوّنتُ علم وطني', 600, 100);
   c.font = '600 30px Cairo'; c.fillText(`${C.SCHOOL} · عيد الاتحاد الـ55`, 600, 790);
   dl(cv, 'علم-الإمارات-بألواني');
 };
